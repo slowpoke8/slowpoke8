@@ -1,6 +1,6 @@
 # This is slowpoke8
 
-Smart contract security researcher
+security researcher
 
 ## Highlights
 
